@@ -51,7 +51,7 @@ Utiliza esta información durante el desarrollo de la práctica.
 | URL | [https://m365.cloud.microsoft](https://m365.cloud.microsoft) |
 | Usuario | Cuenta corporativa asignada al participante |
 | Contraseña | Proporcionada por el instructor por el canal autorizado |
-| Carpeta de trabajo | `OneDrive > Laboratorio_Copilot_JUN` |
+| Carpeta de trabajo | `OneDrive > Laboratorio_Copilot_` [OneDrive > Laboratorio_Copilot](https://azurenetecgp1-my.sharepoint.com/my?id=%2Fpersonal%2F261203micopinst%5Fazurenetecgp1%5Fonmicrosoft%5Fcom%2FDocuments%2FLaboratorio%5FCopilot&ga=1)  |
 
 ## Entorno de laboratorio
 
