@@ -1,10 +1,10 @@
-# Práctica 11. Investigación de tendencias de intralogística con el agente Analyst
+# Práctica 11. Investigación de tendencias de intralogística con el agente Analyst (Analista)
 
 ## Objetivo de la práctica:
 
 Al finalizar la práctica, serás capaz de:
 
-- Utilizar el agente Analyst para investigar información pública de un sector.
+- Utilizar el agente Analyst (Analista) para investigar información pública de un sector.
 - Obtener un análisis comparativo de tendencias, oportunidades y desafíos.
 - Sintetizar hallazgos aplicables a las actividades comerciales y operativas.
 - Verificar las fuentes que respaldan el análisis.
@@ -61,7 +61,7 @@ Utiliza esta información durante el desarrollo de la práctica.
 
 | Componente | Versión | Uso | Fuente oficial |
 |------------|------------|------------|------------|
-| Agente Analyst | Servicio administrado | Análisis de datos e investigación | https://learn.microsoft.com/es-es/copilot/microsoft-365/ |
+| Agente Analyst (Analista) | Servicio administrado | Análisis de datos e investigación | https://learn.microsoft.com/es-es/copilot/microsoft-365/ |
 | Microsoft 365 Copilot (licencia Premium) | Servicio administrado | Chat y asistente en las aplicaciones de Microsoft 365 | https://learn.microsoft.com/es-es/copilot/microsoft-365/ |
 | Microsoft Word | Microsoft 365 (escritorio o web) | Redacción y edición con Copilot | https://support.microsoft.com/es-es/copilot-word |
 
@@ -71,7 +71,7 @@ Utiliza esta información durante el desarrollo de la práctica.
 
 | Recurso | Descripción |
 |------------|------------|
-| Agente **Analyst** | Agente de razonamiento para análisis e investigación. |
+| Agente **Analyst (Analista)** | Agente de razonamiento para análisis e investigación. |
 | `P11_Tendencias_[INICIALES].docx` | Entregable de la práctica. |
 
 ## Instrucciones
