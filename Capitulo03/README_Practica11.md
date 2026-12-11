@@ -1,4 +1,4 @@
-# Práctica 11. Investigación de tendencias de intralogística con el agente Analyst
+# Práctica 11. Investigación de tendencias de intralogística con el agente Analyst (Analista)
 
 ## Objetivo de la práctica:
 
