@@ -141,7 +141,7 @@ Durante esta práctica se realizó:
 
 Como resultado se obtuvo:
 
-- Un prompt reutilizable con el marco de 4 elementos.
+- Un prompt reutilizable con el marco de 4 elementos
 - Criterios para evaluar la calidad de una respuesta de Copilot.
 - El primer entregable del curso.
 
