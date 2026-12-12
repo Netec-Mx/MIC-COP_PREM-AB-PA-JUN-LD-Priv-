@@ -48,7 +48,7 @@ Utiliza esta información durante el desarrollo de la práctica.
 | Entorno | Microsoft 365 del curso |
 | URL | [https://m365.cloud.microsoft](https://m365.cloud.microsoft) |
 | Usuario | Cuenta corporativa asignada al participante |
-| Contraseña | Proporcionada por el instructor por el canal autorizado |
+| Contraseña | Credenciales que corresponden a la cuenta corporativa |
 | Carpeta de trabajo | `OneDrive > Laboratorio_Copilot_JUN` |
 
 ## Entorno de laboratorio
@@ -66,9 +66,9 @@ Utiliza esta información durante el desarrollo de la práctica.
 
 | Recurso | Descripción |
 |------------|------------|
-| `Propuesta_Atencion_Clientes_[INICIALES].docx` | Documento de la Práctica 4. |
-| `Presentacion_Mejora_[INICIALES].pptx` | Presentación de la Práctica 5. |
-| `P07_Seguimiento_[INICIALES].docx` | Entregable de la práctica. |
+| `Propuesta_Atencion_Clientes_[Nombre_Apellido].docx` | Documento de la Práctica 4. |
+| `Presentacion_Mejora_[Nombre_Apellido].pptx` | Presentación de la Práctica 5. |
+| `P07_Seguimiento_[Nombre_Apellido].docx` | Entregable de la práctica. |
 
 ## Instrucciones
 
@@ -81,7 +81,7 @@ Paso 1. Abrir Microsoft Teams y seleccionar **Copilot** en el panel izquierdo.
 Paso 2. Enviar el prompt, referenciando los archivos con `/`:
 
 ```text
-Con base en /Propuesta_Atencion_Clientes_[INICIALES] y /Presentacion_Mejora_[INICIALES], prepara una reunión de coordinación de 45 minutos.
+Con base en /Propuesta_Atencion_Clientes_[Nombre_Apellido] y /Presentacion_Mejora_[Nombre_Apellido], prepara una reunión de coordinación de 45 minutos.
 Entrega: 1) temas a discutir, 2) agenda con tiempos, 3) dos preguntas para cada responsable (Comercial, Servicio, Administración), 4) resultados esperados de la reunión.
 ```
 
@@ -97,7 +97,7 @@ Paso 3. Adjuntar la presentación desde OneDrive y seleccionar **Guardar**.
 
 ### Tarea 3. Crear la plantilla de seguimiento (7 min)
 
-**Objetivo de la tarea:** Tener guardado `P07_Seguimiento_[INICIALES].docx` con la plantilla de acuerdos.
+**Objetivo de la tarea:** Tener guardado `P07_Seguimiento_[Nombre_Apellido].docx` con la plantilla de acuerdos.
 
 Paso 1. En Copilot de Teams, enviar:
 
@@ -105,7 +105,7 @@ Paso 1. En Copilot de Teams, enviar:
 Crea una plantilla de seguimiento de acuerdos para esta reunión con una tabla de columnas: Acuerdo, Responsable, Área, Fecha compromiso, Estado y Comentarios. Agrega una sección de próximos pasos y la fecha de la siguiente revisión.
 ```
 
-Paso 2. Copiar la plantilla a un documento de Word en blanco y guardarlo como `P07_Seguimiento_[INICIALES].docx` en `OneDrive > Laboratorio_Copilot_JUN > Entregables`.
+Paso 2. Copiar la plantilla a un documento de Word en blanco y guardarlo como `P07_Seguimiento_[Nombre_Apellido].docx` en `OneDrive > Laboratorio_Copilot_JUN > Entregables`.
 
 Paso 3. Explicar en una línea, al final del documento, cómo se usaría **Resumen inteligente** (*Intelligent Recap*) de Teams para llenar la plantilla después de la reunión.
 
