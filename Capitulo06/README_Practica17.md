@@ -59,7 +59,7 @@ Utiliza esta información durante el desarrollo de la práctica.
 | Entorno | Microsoft 365 del curso |
 | URL | [https://m365.cloud.microsoft](https://m365.cloud.microsoft) |
 | Usuario | Cuenta corporativa asignada al participante |
-| Contraseña | Proporcionada por el instructor por el canal autorizado |
+| Contraseña | Contraseña que corresponde a la cuenta corporativa |
 | Carpeta de trabajo | `OneDrive > Laboratorio_Copilot_JUN` |
 
 ## Entorno de laboratorio
@@ -81,8 +81,8 @@ Utiliza esta información durante el desarrollo de la práctica.
 | Recurso | Descripción |
 |------------|------------|
 | [Operacion_Almacen_Centro.xlsx](recursos/Operacion_Almacen_Centro.xlsx) | Operación diaria e incidencias de 60 días (ficticios). |
-| Agente `Asesor de Soluciones Intralogísticas [INICIALES]` | Agente del Módulo 5. |
-| Flujo `Registro de solicitudes [INICIALES]` | Flujo del Módulo 4. |
+| Agente `Asesor de Soluciones Intralogísticas [Nombre_Apellido]` | Agente del Módulo 5. |
+| Flujo `Registro de solicitudes [Nombre_Apellido]` | Flujo del Módulo 4. |
 
 Archivos de la práctica:
 
@@ -110,7 +110,7 @@ Comprobar en Excel uno de los indicadores con Copilot (por ejemplo, el promedio 
 
 **Objetivo de la tarea:** Tener dos o tres soluciones intralogísticas relacionadas con los problemas.
 
-Paso 1. Abrir el agente `Asesor de Soluciones Intralogísticas [INICIALES]` y enviar:
+Paso 1. Abrir el agente `Asesor de Soluciones Intralogísticas [Nombre_Apellido]` y enviar:
 
 ```text
 Para un almacén con errores de surtido, paros por mantenimiento de equipos y baterías descargadas, ¿qué soluciones y servicios podrían ayudar? Cita la fuente.
@@ -120,7 +120,7 @@ Para un almacén con errores de surtido, paros por mantenimiento de equipos y ba
 
 **Objetivo de la tarea:** Tener el informe en Word y una presentación de 6 diapositivas.
 
-Paso 1. Crear en Word `P17_Informe_[INICIALES].docx` y usar Copilot:
+Paso 1. Crear en Word `P17_Informe_[Nombre_Apellido].docx` y usar Copilot:
 
 ```text
 Redacta un informe de 1 página con: diagnóstico (usa la tabla de Analyst), alternativas identificadas, acciones propuestas con responsable y plazo, y beneficios esperados.
@@ -128,10 +128,10 @@ Redacta un informe de 1 página con: diagnóstico (usa la tabla de Analyst), alt
 
 Pegar antes la tabla de Analyst y las respuestas del agente en el documento o referenciarlas.
 
-Paso 2. Crear en PowerPoint `P17_Presentacion_[INICIALES].pptx` y usar Copilot:
+Paso 2. Crear en PowerPoint `P17_Presentacion_[Nombre_Apellido].pptx` y usar Copilot:
 
 ```text
-Crea una presentación ejecutiva de 6 diapositivas a partir de /P17_Informe_[INICIALES] para la Dirección de Operaciones, con notas del orador.
+Crea una presentación ejecutiva de 6 diapositivas a partir de /P17_Informe_[Nombre_Apellido] para la Dirección de Operaciones, con notas del orador.
 ```
 
 ### Tarea 4. Comunicar y coordinar (5 min)
@@ -146,7 +146,7 @@ Paso 2. En Teams, crear la reunión `Arranque: eficiencia del almacén Centro` c
 
 **Objetivo de la tarea:** Tener descrita la adaptación del flujo con responsables, notificaciones y validación humana.
 
-Paso 1. En Power Automate, abrir Copilot desde el flujo `Registro de solicitudes [INICIALES]` (sin guardar cambios) y preguntar:
+Paso 1. En Power Automate, abrir Copilot desde el flujo `Registro de solicitudes [Nombre_Apellido]` (sin guardar cambios) y preguntar:
 
 ```text
 ¿Cómo adaptaría este flujo para dar seguimiento a las acciones del proyecto de eficiencia del almacén, con responsables, recordatorios de fechas compromiso y una aprobación antes de cerrar cada acción?
