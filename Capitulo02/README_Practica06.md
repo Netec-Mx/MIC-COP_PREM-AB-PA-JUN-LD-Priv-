@@ -79,7 +79,7 @@ Utiliza esta información durante el desarrollo de la práctica.
 
 Paso 1. Abrir Outlook en la web y seleccionar **Correo nuevo**. En **Para**, escribir su propia dirección de correo (no enviar a otras personas).
 
-Paso 2. Seleccionar el ícono de **Copilot > Borrador con Copilot** y escribir:
+Paso 2. Seleccionar el ícono de **Copilot > Borrador con Copilot** o **Ayudarme a escribir**  e insertar el siguiente texto:
 
 ```text
 Redacta un correo para los responsables de las áreas Comercial, Administrativa y de Servicio presentando la iniciativa de mejora de la atención a clientes.
@@ -95,10 +95,10 @@ Revisar el borrador y seleccionar **Conservar**. Escribir el asunto `Iniciativa:
 Paso 1. Seleccionar **Copilot > Coaching de Copilot** (*Coaching by Copilot*) y revisar las sugerencias sobre tono, claridad y sentimiento del lector. Aplicar las que mejoren el mensaje.
 
 ```text
-Si la opción de coaching no aparece, abrir el panel de Copilot y pedir: Evalúa la claridad, el tono y la efectividad de este correo y sugiere mejoras.
+Si la opción de coaching no aparece, abrir el panel de Copilot y pedir: Evalúa la claridad, el tono y la efectividad de este correo y sugiere mejoras. Tambien podria utilizar la opción de Writing Coach.
 ```
 
-Paso 2. Crear un segundo **Correo nuevo**, usar **Borrador con Copilot** y escribir:
+Paso 2. Crear un segundo **Correo nuevo**, usar **Borrador con Copilot** o **Ayudarme a escribir** y escribir:
 
 ```text
 Adapta el correo anterior para el Director General: máximo 80 palabras, enfocado en resultados y en la decisión que necesitamos de él.
@@ -116,7 +116,7 @@ Redacta la descripción de esta reunión de 45 minutos con objetivo, 4 temas a d
 
 Paso 2. Guardar el evento sin enviar invitaciones a terceros.
 
-Paso 3. Crear un **Correo nuevo** con **Borrador con Copilot**:
+Paso 3. Crear un **Correo nuevo** con **Borrador con Copilot** o **Ayudarme a escribir**:
 
 ```text
 Redacta un correo de seguimiento posterior a la reunión con espacios para acuerdos, responsables, fechas y próximos pasos, en formato de tabla.
