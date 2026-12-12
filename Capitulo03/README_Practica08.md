@@ -47,7 +47,7 @@ Utiliza esta información durante el desarrollo de la práctica.
 | Entorno | Microsoft 365 del curso |
 | URL | [https://m365.cloud.microsoft](https://m365.cloud.microsoft) |
 | Usuario | Cuenta corporativa asignada al participante |
-| Contraseña | Proporcionada por el instructor por el canal autorizado |
+| Contraseña | Contraseña que corresponde a la cuenta corporativa |
 | Carpeta de trabajo | `OneDrive > Laboratorio_Copilot_JUN` |
 
 ## Entorno de laboratorio
@@ -65,7 +65,7 @@ Utiliza esta información durante el desarrollo de la práctica.
 | Recurso | Descripción |
 |------------|------------|
 | [Indicadores_Jungheinrich_2026.xlsx](recursos/Indicadores_Jungheinrich_2026.xlsx) | Hojas Ventas, Alquiler y Mantenimiento con datos ficticios. |
-| `Indicadores_[INICIALES].xlsx` | Copia de trabajo que se reutiliza en las prácticas 9 y 10. |
+| `Indicadores_[Nombre_Apellido].xlsx` | Copia de trabajo que se reutiliza en las prácticas 9 y 10. |
 
 Archivos de la práctica:
 
@@ -127,7 +127,7 @@ Durante esta práctica se realizó:
 
 Como resultado se obtuvo:
 
-- Libro `Indicadores_[INICIALES].xlsx` limpio.
+- Libro `Indicadores_[Nombre_Apellido].xlsx` limpio.
 - Lista de patrones iniciales por región y equipo.
 
 ## Recursos opcionales
