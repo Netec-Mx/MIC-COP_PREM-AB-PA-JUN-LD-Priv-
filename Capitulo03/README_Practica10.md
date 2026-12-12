@@ -48,7 +48,7 @@ Utiliza esta información durante el desarrollo de la práctica.
 | Entorno | Microsoft 365 del curso |
 | URL | [https://m365.cloud.microsoft](https://m365.cloud.microsoft) |
 | Usuario | Cuenta corporativa asignada al participante |
-| Contraseña | Proporcionada por el instructor por el canal autorizado |
+| Contraseña | Contraseña que corresponde a la cuenta corporativa |
 | Carpeta de trabajo | `OneDrive > Laboratorio_Copilot_JUN` |
 
 ## Entorno de laboratorio
@@ -64,12 +64,12 @@ Utiliza esta información durante el desarrollo de la práctica.
 
 | Recurso | Descripción |
 |------------|------------|
-| `Indicadores_[INICIALES].xlsx` | Libro con la hoja Indicadores de la Práctica 9. |
+| `Indicadores_[Nombre_Apellido].xlsx` | Libro con la hoja Indicadores de la Práctica 9. |
 
 Archivos de la práctica:
 
 ```text
-OneDrive/Laboratorio_Copilot_JUN/Entregables/Indicadores_[INICIALES].xlsx
+OneDrive/Laboratorio_Copilot_JUN/Entregables/Indicadores_[Nombre_Apellido].xlsx
 ```
 
 ## Instrucciones
@@ -78,7 +78,7 @@ OneDrive/Laboratorio_Copilot_JUN/Entregables/Indicadores_[INICIALES].xlsx
 
 **Objetivo de la tarea:** Tener un gráfico de importe por región y trimestre y una tabla dinámica de mantenimiento por prioridad.
 
-Paso 1. Abrir `Indicadores_[INICIALES].xlsx`, ir a la hoja **Ventas** y abrir **Copilot**.
+Paso 1. Abrir `Indicadores_[Nombre_Apellido].xlsx`, ir a la hoja **Ventas** y abrir **Copilot**.
 
 Paso 2. Enviar:
 
