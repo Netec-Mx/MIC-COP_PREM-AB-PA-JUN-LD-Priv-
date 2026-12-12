@@ -58,7 +58,7 @@ Las prácticas se realizan en Microsoft 365 desde el navegador; las aplicaciones
 | Dependencia | Versión o restricción | Componente que la necesita | Método de instalación o habilitación |
 |---|---|---|---|
 | Agentes Prompt Coach e Idea Coach | Servicio administrado | Prácticas 1 y 3 | Habilitados por el administrador en el catálogo de agentes |
-| Agente Analyst | Servicio administrado | Prácticas 11 y 17 | Habilitado por el administrador |
+| Agente Analyst (Analista) | Servicio administrado | Prácticas 11 y 17 | Habilitado por el administrador |
 | Creación de agentes | Política del inquilino | Prácticas 15 a 17 | Habilitada por el administrador |
 | Generación de imágenes con Copilot | Servicio administrado | Práctica 2 | Habilitada en el inquilino |
 | Conectores de Forms, SharePoint, Outlook y Aprobaciones | Estándar | Prácticas 12 y 13 | Disponibles en Power Automate |
