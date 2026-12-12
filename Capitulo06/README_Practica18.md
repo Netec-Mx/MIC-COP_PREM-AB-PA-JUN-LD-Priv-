@@ -18,7 +18,7 @@ flowchart LR
     I --> T1["Tarea 1<br/>Recuperar y seleccionar los prompts<br/>⏱️ 3 min"]
     T1 --> T2["Tarea 2<br/>Organizar la biblioteca<br/>⏱️ 4 min"]
     T2 --> T3["Tarea 3<br/>Revisar la calidad de los prompts<br/>⏱️ 2 min"]
-    T3 --> F(["Biblioteca_Prompts_[INICIALES].xlsx"])
+    T3 --> F(["Biblioteca_Prompts_[Nombre_Apellido].xlsx"])
     classDef tarea fill:#e8f0fe,stroke:#1f4e79,color:#1f2a44
     classDef fin fill:#fff4ce,stroke:#b08900,color:#1f2a44
     class T1,T2,T3 tarea
@@ -38,7 +38,7 @@ Utiliza esta información durante el desarrollo de la práctica.
 | Entorno | Microsoft 365 del curso |
 | URL | [https://m365.cloud.microsoft](https://m365.cloud.microsoft) |
 | Usuario | Cuenta corporativa asignada al participante |
-| Contraseña | Proporcionada por el instructor por el canal autorizado |
+| Contraseña | Contraseña que corresponde a la cuenta corporativa |
 | Carpeta de trabajo | `OneDrive > Laboratorio_Copilot_JUN` |
 
 ## Entorno de laboratorio
@@ -56,7 +56,7 @@ Utiliza esta información durante el desarrollo de la práctica.
 | Recurso | Descripción |
 |------------|------------|
 | Entregables de las prácticas 1 a 17 | Prompts utilizados durante el curso. |
-| `Biblioteca_Prompts_[INICIALES].xlsx` | Entregable final del curso. |
+| `Biblioteca_Prompts_[Nombre_Apellido].xlsx` | Entregable final del curso. |
 
 ## Instrucciones
 
@@ -74,7 +74,7 @@ Paso 2. Seleccionar al menos 8 prompts que pueda reutilizar en su área.
 
 ### Tarea 2. Organizar la biblioteca (4 min)
 
-**Objetivo de la tarea:** Tener guardada `Biblioteca_Prompts_[INICIALES].xlsx` con la biblioteca estructurada.
+**Objetivo de la tarea:** Tener guardada `Biblioteca_Prompts_[Nombre_Apellido].xlsx` con la biblioteca estructurada.
 
 Paso 1. Enviar:
 
@@ -82,7 +82,7 @@ Paso 1. Enviar:
 Organiza estos prompts en una tabla con las columnas: Área (Comercial, Administración, Operación, Servicio), Actividad, Herramienta, Prompt con variables entre corchetes, Resultado esperado y Recomendación de revisión humana. Reemplaza los datos específicos por variables como [CLIENTE], [PERIODO] o [ARCHIVO].
 ```
 
-Paso 2. Copiar la tabla a un libro de Excel en blanco, darle formato de tabla con **Ctrl+T** y guardarlo como `Biblioteca_Prompts_[INICIALES].xlsx` en `Entregables`.
+Paso 2. Copiar la tabla a un libro de Excel en blanco, darle formato de tabla con **Ctrl+T** y guardarlo como `Biblioteca_Prompts_[Nombre_Apellido].xlsx` en `Entregables`.
 
 ### Tarea 3. Revisar la calidad de los prompts (2 min)
 
