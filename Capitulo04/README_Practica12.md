@@ -51,7 +51,7 @@ Utiliza esta información durante el desarrollo de la práctica.
 | Entorno | Microsoft 365 del curso |
 | URL | [https://m365.cloud.microsoft](https://m365.cloud.microsoft) |
 | Usuario | Cuenta corporativa asignada al participante |
-| Contraseña | Proporcionada por el instructor por el canal autorizado |
+| Contraseña | Contraseña que corresponde a la cuenta corporativa |
 | Carpeta de trabajo | `OneDrive > Laboratorio_Copilot_JUN` |
 | Power Automate | [https://make.powerautomate.com](https://make.powerautomate.com) |
 | Microsoft Forms | [https://forms.office.com](https://forms.office.com) |
@@ -72,9 +72,9 @@ Utiliza esta información durante el desarrollo de la práctica.
 
 | Recurso | Descripción |
 |------------|------------|
-| Formulario `Solicitud de mantenimiento [INICIALES]` | Se crea en la Tarea 1. |
-| Lista `Solicitudes_Mantenimiento_[INICIALES]` | Se crea en la Tarea 1 en el sitio del curso. |
-| Flujo `Registro de solicitudes [INICIALES]` | Se crea en la Tarea 2 y se amplía en la Práctica 13. |
+| Formulario `Solicitud de mantenimiento [Nombre_Apellido]` | Se crea en la Tarea 1. |
+| Lista `Solicitudes_Mantenimiento_[Nombre_Apellido]` | Se crea en la Tarea 1 en el sitio del curso. |
+| Flujo `Registro de solicitudes [Nombre_Apellido]` | Se crea en la Tarea 2 y se amplía en la Práctica 13. |
 
 ## Instrucciones
 
@@ -82,25 +82,25 @@ Utiliza esta información durante el desarrollo de la práctica.
 
 **Objetivo de la tarea:** Tener el formulario con 5 preguntas y la lista de SharePoint con las mismas columnas.
 
-Paso 1. Abrir [https://forms.office.com](https://forms.office.com), seleccionar **Nuevo formulario** y titularlo `Solicitud de mantenimiento [INICIALES]`.
+Paso 1. Abrir [https://forms.office.com](https://forms.office.com), seleccionar **Nuevo formulario** y titularlo `Solicitud de mantenimiento [Nombre_Apellido]`.
 
 Paso 2. Agregar las preguntas: **Cliente** (texto), **Correo de contacto** (texto), **Tipo de equipo** (opción: Montacargas eléctrico, Apilador, Transpaleta eléctrica, Retráctil), **Descripción de la falla** (texto largo) y **Prioridad** (opción: Alta, Media, Baja). Marcar todas como obligatorias.
 
-Paso 3. Abrir el sitio de SharePoint del curso, seleccionar **Nuevo > Lista > Lista en blanco**, nombrarla `Solicitudes_Mantenimiento_[INICIALES]` y agregar columnas de una línea de texto: Correo, TipoEquipo, Descripcion, Prioridad. Usar la columna **Título** para el cliente.
+Paso 3. Abrir el sitio de SharePoint del curso, seleccionar **Nuevo > Lista > Lista en blanco**, nombrarla `Solicitudes_Mantenimiento_[Nombre_Apellido]` y agregar columnas de una línea de texto: Correo, TipoEquipo, Descripcion, Prioridad. Usar la columna **Título** para el cliente.
 
 ### Tarea 2. Crear el flujo con Copilot (6 min)
 
-**Objetivo de la tarea:** Tener el flujo `Registro de solicitudes [INICIALES]` creado con desencadenador y acciones configurados.
+**Objetivo de la tarea:** Tener el flujo `Registro de solicitudes [Nombre_Apellido]` creado con desencadenador y acciones configurados.
 
 Paso 1. Abrir [https://make.powerautomate.com](https://make.powerautomate.com), en la página de inicio escribir en el cuadro de Copilot la descripción y seleccionar **Generar**:
 
 ```text
-Cuando se envíe una nueva respuesta en el formulario Solicitud de mantenimiento [INICIALES], obtener los detalles de la respuesta, crear un elemento en la lista Solicitudes_Mantenimiento_[INICIALES] de SharePoint y enviar un correo al responsable de seguimiento con el cliente, el tipo de equipo y la prioridad.
+Cuando se envíe una nueva respuesta en el formulario Solicitud de mantenimiento [Nombre_Apellido], obtener los detalles de la respuesta, crear un elemento en la lista Solicitudes_Mantenimiento_[Nombre_Apellido] de SharePoint y enviar un correo al responsable de seguimiento con el cliente, el tipo de equipo y la prioridad.
 ```
 
 Paso 2. Revisar la propuesta (desencadenador **Cuando se envía una respuesta nueva**, acciones **Obtener los detalles de la respuesta**, **Crear elemento** y **Enviar un correo electrónico (V2)**) y seleccionar **Siguiente**. Confirmar las conexiones de Forms, SharePoint y Outlook.
 
-Paso 3. En cada acción, seleccionar el formulario, el sitio y la lista; asignar cada pregunta a su columna y, en **Para** del correo, escribir su propia dirección. Guardar con el nombre `Registro de solicitudes [INICIALES]`.
+Paso 3. En cada acción, seleccionar el formulario, el sitio y la lista; asignar cada pregunta a su columna y, en **Para** del correo, escribir su propia dirección. Guardar con el nombre `Registro de solicitudes [Nombre_Apellido]`.
 
 ### Tarea 3. Probar el flujo (3 min)
 
