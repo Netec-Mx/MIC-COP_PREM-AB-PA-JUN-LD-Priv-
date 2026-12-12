@@ -68,8 +68,8 @@ Utiliza esta información durante el desarrollo de la práctica.
 
 | Recurso | Descripción |
 |------------|------------|
-| `Propuesta_Atencion_Clientes_[INICIALES].docx` | Documento de la Práctica 4. |
-| `Presentacion_Mejora_[INICIALES].pptx` | Presentación de la Práctica 5. |
+| `Propuesta_Atencion_Clientes_[Nombre_Apellido].docx` | Documento de la Práctica 4. |
+| `Presentacion_Mejora_[Nombre_Apellido].pptx` | Presentación de la Práctica 5. |
 
 ## Instrucciones
 
