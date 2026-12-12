@@ -20,7 +20,7 @@ flowchart LR
     T1 --> T2["Tarea 2<br/>Mejorar la estructura y los títulos<br/>⏱️ 5 min"]
     T2 --> T3["Tarea 3<br/>Incorporar elementos visuales<br/>⏱️ 5 min"]
     T3 --> T4["Tarea 4<br/>Generar notas del orador y el resumen<br/>⏱️ 5 min"]
-    T4 --> F(["Presentacion_Mejora_[INICIALES].pptx con notas del orador"])
+    T4 --> F(["Presentacion_Mejora_[Nombre_Apellido].pptx con notas del orador"])
     classDef tarea fill:#e8f0fe,stroke:#1f4e79,color:#1f2a44
     classDef fin fill:#fff4ce,stroke:#b08900,color:#1f2a44
     class T1,T2,T3,T4 tarea
@@ -68,13 +68,13 @@ Utiliza esta información durante el desarrollo de la práctica.
 
 | Recurso | Descripción |
 |------------|------------|
-| `Propuesta_Atencion_Clientes_[INICIALES].docx` | Documento elaborado en la Práctica 4. |
-| `Presentacion_Mejora_[INICIALES].pptx` | Entregable de la práctica. |
+| `Propuesta_Atencion_Clientes_[Nombre_Apellido].docx` | Documento elaborado en la Práctica 4. |
+| `Presentacion_Mejora_[Nombre_Apellido].pptx` | Entregable de la práctica. |
 
 Archivos de la práctica:
 
 ```text
-OneDrive/Laboratorio_Copilot_JUN/Entregables/Propuesta_Atencion_Clientes_[INICIALES].docx
+OneDrive/Laboratorio_Copilot_JUN/Entregables/Propuesta_Atencion_Clientes_[Nombre_Apellido].docx
 ```
 
 ## Instrucciones
@@ -83,12 +83,12 @@ OneDrive/Laboratorio_Copilot_JUN/Entregables/Propuesta_Atencion_Clientes_[INICIA
 
 **Objetivo de la tarea:** Tener una presentación de 7 a 9 diapositivas creada a partir de la propuesta.
 
-Paso 1. Abrir PowerPoint en la web, crear una **Presentación en blanco** y guardarla como `Presentacion_Mejora_[INICIALES].pptx` en `Entregables`.
+Paso 1. Abrir PowerPoint en la web, crear una **Presentación en blanco** y guardarla como `Presentacion_Mejora_[Nombre_Apellido].pptx` en `Entregables`.
 
 Paso 2. Abrir **Copilot** y enviar el prompt, referenciando el documento con `/`:
 
 ```text
-Crea una presentación a partir de /Propuesta_Atencion_Clientes_[INICIALES].
+Crea una presentación a partir de /Propuesta_Atencion_Clientes_[Nombre_Apellido].
 Audiencia: responsables de las áreas Comercial, Servicio y Administración.
 Propósito: obtener su compromiso para iniciar las acciones en 60 días.
 Extensión: 8 diapositivas. Mensajes clave: tiempo de respuesta actual vs meta, acciones prioritarias y beneficios.
