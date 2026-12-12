@@ -37,7 +37,7 @@ Utiliza esta información durante el desarrollo de la práctica.
 | Entorno | Microsoft 365 del curso |
 | URL | [https://m365.cloud.microsoft](https://m365.cloud.microsoft) |
 | Usuario | Cuenta corporativa asignada al participante |
-| Contraseña | Proporcionada por el instructor por el canal autorizado |
+| Contraseña | Contraseña que corresponde a la cuenta corporativa |
 | Carpeta de trabajo | `OneDrive > Laboratorio_Copilot_JUN` |
 
 ## Entorno de laboratorio
@@ -54,8 +54,8 @@ Utiliza esta información durante el desarrollo de la práctica.
 
 | Recurso | Descripción |
 |------------|------------|
-| Agente `Asesor de Soluciones Intralogísticas [INICIALES]` | Agente de la Práctica 15. |
-| `P16_Pruebas_Agente_[INICIALES].docx` | Entregable de la práctica. |
+| Agente `Asesor de Soluciones Intralogísticas [Nombre_Apellido]` | Agente de la Práctica 15. |
+| `P16_Pruebas_Agente_[Nombre_Apellido].docx` | Entregable de la práctica. |
 
 ## Instrucciones
 
@@ -63,7 +63,7 @@ Utiliza esta información durante el desarrollo de la práctica.
 
 **Objetivo de la tarea:** Tener una matriz con 6 consultas, la respuesta y si cita fuente.
 
-Paso 1. Abrir el agente desde **Agentes** y crear en Word el documento `P16_Pruebas_Agente_[INICIALES].docx` con una tabla: Consulta, Tipo, ¿Cita fuente?, ¿Respuesta correcta?, Ajuste.
+Paso 1. Abrir el agente desde **Agentes** y crear en Word el documento `P16_Pruebas_Agente_[Nombre_Apellido].docx` con una tabla: Consulta, Tipo, ¿Cita fuente?, ¿Respuesta correcta?, Ajuste.
 
 Paso 2. Enviar al agente, una por una, las consultas y registrar el resultado:
 
