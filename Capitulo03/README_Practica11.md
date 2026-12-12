@@ -4,7 +4,7 @@
 
 Al finalizar la práctica, serás capaz de:
 
-- Utilizar el agente Analyst para investigar información pública de un sector.
+- Utilizar el agente Analyst (Analista para investigar información pública de un sector.
 - Obtener un análisis comparativo de tendencias, oportunidades y desafíos.
 - Sintetizar hallazgos aplicables a las actividades comerciales y operativas.
 - Verificar las fuentes que respaldan el análisis.
@@ -16,17 +16,17 @@ El siguiente diagrama resume las actividades a realizar.
 ```mermaid
 flowchart LR
     I(["Inicio"])
-    I --> T1["Tarea 1<br/>Investigar tendencias con Analyst<br/>⏱️ 6 min"]
+    I --> T1["Tarea 1<br/>Investigar tendencias con Analyst (Analista)<br/>⏱️ 6 min"]
     T1 --> T2["Tarea 2<br/>Comparar oportunidades y desafíos<br/>⏱️ 4 min"]
     T2 --> T3["Tarea 3<br/>Sintetizar los hallazgos<br/>⏱️ 3 min"]
-    T3 --> F(["P11_Tendencias_[INICIALES].docx con síntesis y fuentes"])
+    T3 --> F(["P11_Tendencias_[Nombre_Apellido].docx con síntesis y fuentes"])
     classDef tarea fill:#e8f0fe,stroke:#1f4e79,color:#1f2a44
     classDef fin fill:#fff4ce,stroke:#b08900,color:#1f2a44
     class T1,T2,T3 tarea
     class F fin
 ```
 
-Cómo trabaja el agente Analyst:
+Cómo trabaja el agente Analyst (Analista):
 
 ```mermaid
 sequenceDiagram
@@ -61,7 +61,7 @@ Utiliza esta información durante el desarrollo de la práctica.
 
 | Componente | Versión | Uso | Fuente oficial |
 |------------|------------|------------|------------|
-| Agente Analyst | Servicio administrado | Análisis de datos e investigación | https://learn.microsoft.com/es-es/copilot/microsoft-365/ |
+| Agente Analyst (Analista) | Servicio administrado | Análisis de datos e investigación | https://support.microsoft.com/es-es/microsoft-365-copilot/get-started-with-analyst-in-micrososft-365-copilot |
 | Microsoft 365 Copilot (licencia Premium) | Servicio administrado | Chat y asistente en las aplicaciones de Microsoft 365 | https://learn.microsoft.com/es-es/copilot/microsoft-365/ |
 | Microsoft Word | Microsoft 365 (escritorio o web) | Redacción y edición con Copilot | https://support.microsoft.com/es-es/copilot-word |
 
@@ -71,16 +71,16 @@ Utiliza esta información durante el desarrollo de la práctica.
 
 | Recurso | Descripción |
 |------------|------------|
-| Agente **Analyst** | Agente de razonamiento para análisis e investigación. |
-| `P11_Tendencias_[INICIALES].docx` | Entregable de la práctica. |
+| Agente **Analyst (Analista)** | Agente de razonamiento para análisis e investigación. |
+| `P11_Tendencias_[Nombre_Apellido].docx` | Entregable de la práctica. |
 
 ## Instrucciones
 
-### Tarea 1. Investigar tendencias con Analyst (6 min)
+### Tarea 1. Investigar tendencias con Analyst (Analista) (6 min)
 
 **Objetivo de la tarea:** Obtener un análisis de tres tendencias del sector con sus fuentes.
 
-Paso 1. En Copilot, seleccionar **Agentes**, abrir **Analyst** y verificar que la búsqueda web esté permitida.
+Paso 1. En Copilot, seleccionar **Agentes**, abrir **Analyst(Analista)** y verificar que la búsqueda web esté permitida.
 
 Paso 2. Enviar:
 
@@ -105,7 +105,7 @@ Paso 2. Abrir dos de las fuentes citadas y comprobar que respaldan lo que afirma
 
 ### Tarea 3. Sintetizar los hallazgos (3 min)
 
-**Objetivo de la tarea:** Tener guardado `P11_Tendencias_[INICIALES].docx` con la síntesis y las fuentes.
+**Objetivo de la tarea:** Tener guardado `P11_Tendencias_[Nombre_Apellido].docx` con la síntesis y las fuentes.
 
 Paso 1. Enviar:
 
@@ -113,7 +113,7 @@ Paso 1. Enviar:
 Sintetiza en 5 viñetas los hallazgos más relevantes para las áreas comercial y de servicio de un proveedor de soluciones intralogísticas, e incluye las fuentes.
 ```
 
-Paso 2. Copiar la tabla y la síntesis a un documento de Word y guardarlo como `P11_Tendencias_[INICIALES].docx` en `OneDrive > Laboratorio_Copilot_JUN > Entregables`.
+Paso 2. Copiar la tabla y la síntesis a un documento de Word y guardarlo como `P11_Tendencias_[Nombre_Apellido].docx` en `OneDrive > Laboratorio_Copilot_JUN > Entregables`.
 
 ### Resultado esperado
 
