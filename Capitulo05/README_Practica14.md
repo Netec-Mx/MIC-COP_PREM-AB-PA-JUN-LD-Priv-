@@ -17,7 +17,7 @@ flowchart LR
     I(["Inicio"])
     I --> T1["Tarea 1<br/>Definir propósito, usuarios y consultas<br/>⏱️ 4 min"]
     T1 --> T2["Tarea 2<br/>Redactar las instrucciones del agente<br/>⏱️ 4 min"]
-    T2 --> F(["P14_Diseno_Agente_[INICIALES].docx"])
+    T2 --> F(["P14_Diseno_Agente_[Nombre_Apellido].docx"])
     classDef tarea fill:#e8f0fe,stroke:#1f4e79,color:#1f2a44
     classDef fin fill:#fff4ce,stroke:#b08900,color:#1f2a44
     class T1,T2 tarea
@@ -60,7 +60,7 @@ Utiliza esta información durante el desarrollo de la práctica.
 | Entorno | Microsoft 365 del curso |
 | URL | [https://m365.cloud.microsoft](https://m365.cloud.microsoft) |
 | Usuario | Cuenta corporativa asignada al participante |
-| Contraseña | Proporcionada por el instructor por el canal autorizado |
+| Contraseña | Contraseña que corresponde a la cuenta corporativa |
 | Carpeta de trabajo | `OneDrive > Laboratorio_Copilot_JUN` |
 
 ## Entorno de laboratorio
@@ -77,7 +77,7 @@ Utiliza esta información durante el desarrollo de la práctica.
 | Recurso | Descripción |
 |------------|------------|
 | Sitio público de Jungheinrich | [https://www.jungheinrich.com](https://www.jungheinrich.com) (fuente que usará el agente). |
-| `P14_Diseno_Agente_[INICIALES].docx` | Diseño del agente, se usa en la Práctica 15. |
+| `P14_Diseno_Agente_[Nombre_Apellido].docx` | Diseño del agente, se usa en la Práctica 15. |
 
 ## Instrucciones
 
@@ -104,7 +104,7 @@ Paso 1. Enviar:
 Redacta las instrucciones del agente en segunda persona, máximo 150 palabras: tono, formato de respuesta (viñetas y fuente consultada), cómo actuar cuando no encuentre información (decirlo y sugerir contactar al área correspondiente) y prohibiciones (no inventar precios, disponibilidad ni datos de clientes).
 ```
 
-Paso 2. Copiar la ficha y las instrucciones a Word y guardar como `P14_Diseno_Agente_[INICIALES].docx` en `OneDrive > Laboratorio_Copilot_JUN > Entregables`.
+Paso 2. Copiar la ficha y las instrucciones a Word y guardar como `P14_Diseno_Agente_[Nombre_Apellido].docx` en `OneDrive > Laboratorio_Copilot_JUN > Entregables`.
 
 ### Resultado esperado
 
