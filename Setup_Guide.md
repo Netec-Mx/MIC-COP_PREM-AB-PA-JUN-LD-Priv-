@@ -120,7 +120,7 @@ No aplica: el curso se realiza en servicios web de Microsoft 365.
 | Parámetro | Valor o convención | Observaciones |
 |---|---|---|
 | Carpeta de trabajo | `OneDrive > Laboratorio_Copilot_JUN` | Todos los entregables en `Entregables` |
-| Sufijo de nombres | `[INICIALES]` del participante | Archivos, formularios, listas, flujos y agentes |
+| Sufijo de nombres | `[Nombre_Apellido]` del participante | Archivos, formularios, listas, flujos y agentes |
 | Destinatarios de correo | La propia cuenta del participante | No enviar correos a terceros durante el curso |
 | Datos | Ficticios | No usar información real de clientes |
 
@@ -129,7 +129,7 @@ No aplica: el curso se realiza en servicios web de Microsoft 365.
 | Recurso | Nombre o identificador | Estructura o configuración base | Responsable de creación |
 |---|---|---|---|
 | Sitio de SharePoint | `Laboratorio Copilot JUN` | Sitio de grupo con participantes como miembros | Instructor |
-| Lista de SharePoint | `Solicitudes_Mantenimiento_[INICIALES]` | Título, Correo, TipoEquipo, Descripcion, Prioridad | Participante (Práctica 12) |
+| Lista de SharePoint | `Solicitudes_Mantenimiento_[Nombre_Apellido]` | Título, Correo, TipoEquipo, Descripcion, Prioridad | Participante (Práctica 12) |
 
 ## Correcciones de coherencia
 
