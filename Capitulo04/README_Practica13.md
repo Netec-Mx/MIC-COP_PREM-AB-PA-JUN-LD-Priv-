@@ -75,8 +75,8 @@ Utiliza esta información durante el desarrollo de la práctica.
 
 | Recurso | Descripción |
 |------------|------------|
-| Flujo `Registro de solicitudes [INICIALES]` | Flujo de la Práctica 12. |
-| Lista `Solicitudes_Mantenimiento_[INICIALES]` | Lista de registro. |
+| Flujo `Registro de solicitudes [Nombre_Apellido]` | Flujo de la Práctica 12. |
+| Lista `Solicitudes_Mantenimiento_[Nombre_Apellido]` | Lista de registro. |
 
 ## Instrucciones
 
@@ -84,7 +84,7 @@ Utiliza esta información durante el desarrollo de la práctica.
 
 **Objetivo de la tarea:** Tener una condición que separe las solicitudes de prioridad Alta.
 
-Paso 1. Abrir el flujo `Registro de solicitudes [INICIALES]` en modo **Editar** y abrir el panel de **Copilot**.
+Paso 1. Abrir el flujo `Registro de solicitudes [Nombre_Apellido]` en modo **Editar** y abrir el panel de **Copilot**.
 
 Paso 2. Escribir en Copilot:
 
