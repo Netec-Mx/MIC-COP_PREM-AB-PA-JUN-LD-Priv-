@@ -52,7 +52,7 @@ Utiliza esta información durante el desarrollo de la práctica.
 | Entorno | Microsoft 365 del curso |
 | URL | [https://m365.cloud.microsoft](https://m365.cloud.microsoft) |
 | Usuario | Cuenta corporativa asignada al participante |
-| Contraseña | Proporcionada por el instructor por el canal autorizado |
+| Contraseña | Contraseña que corresponde a la cuenta corporativa |
 | Carpeta de trabajo | `OneDrive > Laboratorio_Copilot_JUN` |
 
 ## Entorno de laboratorio
@@ -69,7 +69,7 @@ Utiliza esta información durante el desarrollo de la práctica.
 
 | Recurso | Descripción |
 |------------|------------|
-| `P14_Diseno_Agente_[INICIALES].docx` | Diseño de la Práctica 14. |
+| `P14_Diseno_Agente_[Nombre_Apellido].docx` | Diseño de la Práctica 14. |
 | Sitio público de Jungheinrich | [https://www.jungheinrich.com](https://www.jungheinrich.com) |
 
 ## Instrucciones
@@ -80,7 +80,7 @@ Utiliza esta información durante el desarrollo de la práctica.
 
 Paso 1. En Copilot, seleccionar **Agentes > Crear agente** (*Create agent*). Seleccionar la pestaña **Configurar** (*Configure*).
 
-Paso 2. Escribir el nombre `Asesor de Soluciones Intralogísticas [INICIALES]` y la descripción: `Responde consultas sobre equipos, almacenamiento, alquiler y mantenimiento de Jungheinrich con información pública`.
+Paso 2. Escribir el nombre `Asesor de Soluciones Intralogísticas [Nombre_Apellido]` y la descripción: `Responde consultas sobre equipos, almacenamiento, alquiler y mantenimiento de Jungheinrich con información pública`.
 
 Paso 3. Pegar en **Instrucciones** las instrucciones redactadas en la Práctica 14.
 
